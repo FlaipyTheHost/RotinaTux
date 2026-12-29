@@ -29,11 +29,11 @@ gerenciador de janelas e uma barra de tarefas feita para o WinThor.
 
 ## Instalação
 
-Baixe `rotinatux-instalador.sh` na [página de versões](https://github.com/FlaipyTheHost/RotinaTux/releases) e
+Baixe `rotinatux.sh` na [página de versões](https://github.com/FlaipyTheHost/RotinaTux/releases) e
 execute:
 
 ```bash
-bash rotinatux-instalador.sh
+bash rotinatux.sh
 ```
 
 Não use `sudo`: a senha de administrador é pedida só para instalar pacotes do sistema. O
